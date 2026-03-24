@@ -1,0 +1,76 @@
+{
+  "agent": "CommunicationAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "summary": {
+    "recall_reminders": 15,
+    "post_visit_followups": 0,
+    "reengagement_messages": 0,
+    "total_messages_queued": 15
+  },
+  "campaigns": {
+    "recall_reminders": [
+      {
+        "type": "recall_reminder",
+        "patient_id": "P002",
+        "name": "Sarah O'Brien",
+        "channel": "SMS",
+        "to": "+353872345678",
+        "subject": "Time for your dental check-up!",
+        "message": "Hi Sarah, it's been 19 months since your last visit to Smile Dublin! Time for your Whitening \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+        "priority": "high"
+      },
+      {
+        "type": "recall_reminder",
+        "patient_id": "P003",
+        "name": "Liam Walsh",
+        "channel": "SMS",
+        "to": "+353873456789",
+        "subject": "Time for your dental check-up!",
+        "message": "Hi Liam, it's been 28 months since your last visit to Smile Dublin! Time for your Orthodontics \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+        "priority": "high"
+      },
+      {
+        "type": "recall_reminder",
+        "patient_id": "P005",
+        "name": "Conor Kelly",
+        "channel": "SMS",
+        "to": "+353875678901",
+        "subject": "Time for your dental check-up!",
+        "message": "Hi Conor, it's been 21 months since your last visit to Smile Dublin! Time for your Emergency \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+        "priority": "high"
+      },
+      {
+        "type": "recall_reminder",
+        "patient_id": "P007",
+        "name": "Cian Farrell",
+        "channel": "SMS",
+        "to": "+353877890123",
+        "subject": "Time for your dental check-up!",
+        "message": "Hi Cian, it's been 24 months since your last visit to Smile Dublin! Time for your Consultation \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+        "priority": "high"
+      },
+      {
+        "type": "recall_reminder",
+        "patient_id": "P009",
+        "name": "Roisin McCarthy",
+        "channel": "SMS",
+        "to": "+353879012345",
+        "subject": "Time for your dental check-up!",
+        "message": "Hi Roisin, it's been 16 months since your last visit to Smile Dublin! Time for your Cleaning \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+        "priority": "high"
+      }
+    ],
+    "post_visit_followups": [],
+    "reengagement": []
+  },
+  "insights": [
+    "15 patients are overdue for a recall check-up",
+    "0 inactive patients targeted for re-engagement",
+    "0 post-visit follow-ups ready to send today"
+  ],
+  "recommended_schedule": {
+    "recall_reminders": "Send every Monday 9am",
+    "post_visit_followups": "Send same evening as appointment",
+    "reengagement": "Send first Tuesday of each month"
+  }
+}

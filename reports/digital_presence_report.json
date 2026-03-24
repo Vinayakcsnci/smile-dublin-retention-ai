@@ -1,0 +1,155 @@
+{
+  "agent": "DigitalPresenceAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "blog_post_this_week": {
+    "title": "5 Signs You Might Need a Filling",
+    "slug": "signs-you-need-a-filling",
+    "intro": "Cavities don't always hurt \u2014 at least not at first. Knowing the early warning signs can save you from more costly treatment later on.",
+    "sections": [
+      "Tooth sensitivity to hot or cold",
+      "Visible holes or dark spots",
+      "Pain when biting or chewing",
+      "Food getting stuck in the same spot",
+      "When to call your dentist"
+    ],
+    "seo_keywords": [
+      "dental filling Dublin",
+      "cavity symptoms",
+      "dentist Dublin"
+    ],
+    "call_to_action": "Concerned about a tooth? Book a same-day consultation \u2192",
+    "publish_date": "2026-03-24",
+    "estimated_read_time": "3 minutes",
+    "word_count_target": 600
+  },
+  "seo_issues": [
+    {
+      "issue": "No booking CTA on homepage",
+      "priority": "high",
+      "fix": "Add 'Book Now' button above the fold"
+    },
+    {
+      "issue": "Page load speed > 4 seconds on mobile",
+      "priority": "high",
+      "fix": "Compress images, enable caching"
+    },
+    {
+      "issue": "Missing meta descriptions on 3 pages",
+      "priority": "medium",
+      "fix": "Add keyword-rich meta descriptions"
+    },
+    {
+      "issue": "No Google Business profile posts in 3 months",
+      "priority": "medium",
+      "fix": "Post weekly update with booking link"
+    },
+    {
+      "issue": "Booking page not mobile-friendly",
+      "priority": "high",
+      "fix": "Rebuild booking form for mobile"
+    }
+  ],
+  "website_updates": {
+    "homepage": {
+      "needed": [
+        "Add 'Book Online' button (primary CTA)",
+        "Update hero image \u2014 current one looks dated",
+        "Add Google Reviews widget (current rating badge)",
+        "List same-day appointment availability"
+      ]
+    },
+    "services_page": {
+      "services": [
+        {
+          "name": "General Check-Up & Clean",
+          "price_range": "\u20ac60\u2013\u20ac80",
+          "duration": "45 mins"
+        },
+        {
+          "name": "Teeth Whitening",
+          "price_range": "\u20ac250\u2013\u20ac350",
+          "duration": "60 mins"
+        },
+        {
+          "name": "Fillings (Composite)",
+          "price_range": "\u20ac80\u2013\u20ac150",
+          "duration": "45 mins"
+        },
+        {
+          "name": "Root Canal",
+          "price_range": "\u20ac350\u2013\u20ac600",
+          "duration": "90 mins"
+        },
+        {
+          "name": "Orthodontics / Braces",
+          "price_range": "\u20ac2,000\u2013\u20ac5,000",
+          "duration": "Ongoing"
+        },
+        {
+          "name": "Crowns",
+          "price_range": "\u20ac500\u2013\u20ac900",
+          "duration": "2 visits"
+        },
+        {
+          "name": "Bridges",
+          "price_range": "\u20ac600\u2013\u20ac1,200",
+          "duration": "2 visits"
+        },
+        {
+          "name": "Emergency Appointment",
+          "price_range": "\u20ac80\u2013\u20ac120",
+          "duration": "30 mins"
+        }
+      ],
+      "note": "Price ranges added for transparency \u2014 reduces pre-call friction"
+    },
+    "faqs_page": {
+      "faqs": [
+        {
+          "q": "How do I book an appointment?",
+          "a": "You can book online at smiledublin.ie/book, call us at 01-XXXXXXX, or reply to any SMS reminder."
+        },
+        {
+          "q": "Do you offer same-day appointments?",
+          "a": "Yes! We keep daily same-day slots available for urgent cases. Call us first thing in the morning."
+        },
+        {
+          "q": "What insurance do you accept?",
+          "a": "We accept VHI, Laya Healthcare, Irish Life, and most major dental plans. We also offer payment plans."
+        },
+        {
+          "q": "How do I know when I'm due for a check-up?",
+          "a": "We'll send you an SMS reminder when you're due. You can also book directly online any time."
+        },
+        {
+          "q": "What are your opening hours?",
+          "a": "Mon\u2013Fri: 8am\u20136pm. Saturday: 9am\u20132pm. Emergency slots available on request."
+        }
+      ]
+    },
+    "opening_hours": {
+      "monday_friday": "8:00am \u2013 6:00pm",
+      "saturday": "9:00am \u2013 2:00pm",
+      "sunday": "Closed",
+      "emergency": "Call 01-XXXXXXX for out-of-hours emergencies"
+    }
+  },
+  "google_business_post": {
+    "text": "\ud83e\uddb7 Same-day dental appointments now available at Smile Dublin! No long waits \u2014 book online in under 60 seconds. New patients welcome. Call 01-XXXXXXX or visit smiledublin.ie/book",
+    "cta": "Book online",
+    "link": "https://smiledublin.ie/book",
+    "recommended_frequency": "Weekly"
+  },
+  "booking_tool_recommendation": {
+    "tool": "Calendly (free tier)",
+    "link": "calendly.com",
+    "embed": "Embed on website + link in Google Maps, SMS, email signatures",
+    "backup": "Google Forms as fallback if Calendly unavailable"
+  },
+  "insights": [
+    "3 high-priority SEO issues need immediate attention",
+    "No online booking = losing patients to competitors daily",
+    "Weekly blog posts improve local SEO within 4\u20138 weeks",
+    "Google Business profile posts increase click-through from Maps"
+  ]
+}

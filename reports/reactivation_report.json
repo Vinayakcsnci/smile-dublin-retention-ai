@@ -1,0 +1,177 @@
+{
+  "agent": "ReactivationAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "summary": {
+    "total_inactive": 11,
+    "segment_6_to_12_months": 0,
+    "segment_12_plus_months": 11,
+    "expected_reactivation_rate": "10-15%",
+    "estimated_patients_recovered": 1
+  },
+  "segments": {
+    "6_to_12_months": {
+      "patients": [],
+      "ab_split": {
+        "variant_a": 0,
+        "variant_b": 0
+      },
+      "strategy": "Highlight improved booking + same-day slots",
+      "channel": "SMS primary, Email secondary",
+      "send_schedule": "Tuesday 10am"
+    },
+    "12_plus_months": {
+      "patients": [
+        {
+          "patient_id": "P019",
+          "name": "Maeve Connolly",
+          "email": "maeve.connolly@gmail.com",
+          "phone": "+353879999999",
+          "last_visit": "2024-11-11",
+          "months_inactive": 16.4,
+          "nps_score": 7,
+          "treatment_type": "Cleaning",
+          "ab_variant": "variant_a",
+          "message": "Hi Maeve, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        },
+        {
+          "patient_id": "P009",
+          "name": "Roisin McCarthy",
+          "email": "roisin.mccarthy@gmail.com",
+          "phone": "+353879012345",
+          "last_visit": "2024-12-05",
+          "months_inactive": 15.6,
+          "nps_score": 6,
+          "treatment_type": "Cleaning",
+          "ab_variant": "variant_b",
+          "message": "Hi Roisin, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+        },
+        {
+          "patient_id": "P002",
+          "name": "Sarah O'Brien",
+          "email": "sarah.obrien@gmail.com",
+          "phone": "+353872345678",
+          "last_visit": "2024-09-03",
+          "months_inactive": 18.7,
+          "nps_score": 5,
+          "treatment_type": "Whitening",
+          "ab_variant": "variant_b",
+          "message": "Hi Sarah, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+        },
+        {
+          "patient_id": "P012",
+          "name": "Declan Ryan",
+          "email": "declan.ryan@gmail.com",
+          "phone": "+353872222222",
+          "last_visit": "2024-07-19",
+          "months_inactive": 20.2,
+          "nps_score": 5,
+          "treatment_type": "Whitening",
+          "ab_variant": "variant_b",
+          "message": "Hi Declan, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+        },
+        {
+          "patient_id": "P016",
+          "name": "Michael O'Connor",
+          "email": "michael.oconnor@gmail.com",
+          "phone": "+353876666666",
+          "last_visit": "2024-08-08",
+          "months_inactive": 19.5,
+          "nps_score": 5,
+          "treatment_type": "General Checkup",
+          "ab_variant": "variant_a",
+          "message": "Hi Michael, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        },
+        {
+          "patient_id": "P005",
+          "name": "Conor Kelly",
+          "email": "conor.kelly@gmail.com",
+          "phone": "+353875678901",
+          "last_visit": "2024-06-15",
+          "months_inactive": 21.3,
+          "nps_score": 4,
+          "treatment_type": "Emergency",
+          "ab_variant": "variant_a",
+          "message": "Hi Conor, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        },
+        {
+          "patient_id": "P014",
+          "name": "Patrick Dolan",
+          "email": "patrick.dolan@gmail.com",
+          "phone": "+353874444444",
+          "last_visit": "2024-01-25",
+          "months_inactive": 26.0,
+          "nps_score": 4,
+          "treatment_type": "Root Canal",
+          "ab_variant": "variant_a",
+          "message": "Hi Patrick, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        },
+        {
+          "patient_id": "P003",
+          "name": "Liam Walsh",
+          "email": "liam.walsh@gmail.com",
+          "phone": "+353873456789",
+          "last_visit": "2023-11-20",
+          "months_inactive": 28.1,
+          "nps_score": 3,
+          "treatment_type": "Orthodontics",
+          "ab_variant": "variant_a",
+          "message": "Hi Liam, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        },
+        {
+          "patient_id": "P010",
+          "name": "Sean Gallagher",
+          "email": "sean.gallagher@gmail.com",
+          "phone": "+353870123456",
+          "last_visit": "2023-08-30",
+          "months_inactive": 30.8,
+          "nps_score": 3,
+          "treatment_type": "Crowns",
+          "ab_variant": "variant_b",
+          "message": "Hi Sean, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+        },
+        {
+          "patient_id": "P007",
+          "name": "Cian Farrell",
+          "email": "cian.farrell@gmail.com",
+          "phone": "+353877890123",
+          "last_visit": "2024-03-10",
+          "months_inactive": 24.5,
+          "nps_score": 2,
+          "treatment_type": "Consultation",
+          "ab_variant": "variant_a",
+          "message": "Hi Cian, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        },
+        {
+          "patient_id": "P018",
+          "name": "Brian Sheridan",
+          "email": "brian.sheridan@gmail.com",
+          "phone": "+353878888888",
+          "last_visit": "2023-05-12",
+          "months_inactive": 34.4,
+          "nps_score": 2,
+          "treatment_type": "Bridges",
+          "ab_variant": "variant_a",
+          "message": "Hi Brian, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+        }
+      ],
+      "ab_split": {
+        "variant_a": 7,
+        "variant_b": 4
+      },
+      "strategy": "Re-introduce practice with offer/hook",
+      "channel": "SMS + Email",
+      "send_schedule": "Wednesday 11am"
+    }
+  },
+  "ab_test_plan": {
+    "metric": "Booking conversion rate",
+    "duration": "4 weeks",
+    "success_threshold": "Variant with >2% higher conversion wins",
+    "notes": "Track using unique booking link per variant"
+  },
+  "insights": [
+    "0 patients inactive 6-12 months \u2014 highest chance of recovery",
+    "11 patients inactive 12+ months \u2014 need stronger hook",
+    "Patients with NPS \u2265 7 are priority \u2014 already have goodwill"
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "agent": "CoordinatorAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "weekly_summary": {
+    "top_issue": "Appointment Access",
+    "top_issue_percentage": 33.3,
+    "google_rating": 3.07,
+    "inactive_patients": 11,
+    "messages_queued": 15,
+    "open_slots": 13,
+    "unresponded_reviews": 10
+  },
+  "causal_chain": {
+    "root_cause": "Low appointment availability",
+    "effect_1": "33.3% of negative feedback about 'appointment access'",
+    "effect_2": "Patients switching to Bright Dental (same-day advantage)",
+    "effect_3": "Google rating at 3.07/5 \u2014 below target of 4.6",
+    "effect_4": "11 patients now inactive",
+    "compound_effect": "Reduced bookings + declining reputation = revenue loss"
+  },
+  "kpi_dashboard": {
+    "google_rating": {
+      "value": 3.07,
+      "target": 4.6,
+      "status": "red",
+      "trend": "\u2198 Needs work"
+    },
+    "appointment_utilisation": {
+      "value": 44.0,
+      "target": 85,
+      "status": "red",
+      "trend": "13 open slots this week"
+    },
+    "inactive_patients": {
+      "value": 11,
+      "target": 0,
+      "status": "red",
+      "trend": "Est. 1 recoverable with campaign"
+    },
+    "messages_queued": {
+      "value": 15,
+      "target": 10,
+      "status": "green",
+      "trend": "Automation ready"
+    },
+    "unresponded_reviews": {
+      "value": 10,
+      "target": 0,
+      "status": "red",
+      "trend": "Draft responses ready"
+    }
+  },
+  "priority_actions": [
+    {
+      "rank": 1,
+      "action": "Add same-day appointment slots",
+      "agent": "AccessAgent",
+      "impact": "High",
+      "effort": "Low",
+      "timeline": "This week",
+      "metric": "Booking rate",
+      "detail": "Contact 5 waitlisted patients immediately"
+    },
+    {
+      "rank": 2,
+      "action": "Launch reactivation SMS campaign",
+      "agent": "ReactivationAgent",
+      "impact": "High",
+      "effort": "Low",
+      "timeline": "This week",
+      "metric": "Patients recovered",
+      "detail": "Target 11 inactive patients \u2014 estimated 1 recovered"
+    },
+    {
+      "rank": 3,
+      "action": "Respond to Google reviews + request new reviews",
+      "agent": "ReputationAgent",
+      "impact": "High",
+      "effort": "Low",
+      "timeline": "Today",
+      "metric": "Google rating",
+      "detail": "Respond to 10 unresponded reviews. Need 58 more 5-star reviews"
+    },
+    {
+      "rank": 4,
+      "action": "Fix website booking & mobile experience",
+      "agent": "DigitalPresenceAgent",
+      "impact": "High",
+      "effort": "Medium",
+      "timeline": "This week",
+      "metric": "Online bookings",
+      "detail": "Fix 3 high-priority SEO issues. Add Calendly booking widget"
+    },
+    {
+      "rank": 5,
+      "action": "Send recall reminders to overdue patients",
+      "agent": "CommunicationAgent",
+      "impact": "Medium",
+      "effort": "Low",
+      "timeline": "Monday",
+      "metric": "Appointment bookings",
+      "detail": "Queue 15 messages across recall, follow-up & re-engagement"
+    }
+  ],
+  "impact_forecast": {
+    "week_1_2": {
+      "actions": [
+        "Same-day slots opened",
+        "Reactivation SMS sent",
+        "Review responses published"
+      ],
+      "expected_outcomes": [
+        "+8-12% booking rate",
+        "10-15% reactivation response rate",
+        "Google rating +0.2"
+      ]
+    },
+    "week_3_4": {
+      "actions": [
+        "Website booking live",
+        "Blog post published",
+        "Communication automation running"
+      ],
+      "expected_outcomes": [
+        "Online bookings start",
+        "+5% new patient enquiries",
+        "SEO improvement begins"
+      ]
+    },
+    "month_2": {
+      "actions": [
+        "Full system running",
+        "A/B test results in"
+      ],
+      "expected_outcomes": [
+        "10-20% inactive patients recovered",
+        "Google rating approaching 4.5",
+        "Competing with Bright Dental on access"
+      ]
+    }
+  },
+  "agent_results": {
+    "feedback": {
+      "agent": "FeedbackAgent",
+      "generated_at": "2026-03-24 10:35:45",
+      "summary": {
+        "total_feedback_items": 30,
+        "average_google_rating": 3.07,
+        "top_issue": "appointment_access",
+        "top_issue_percentage": 33.3,
+        "sentiment_breakdown": {
+          "negative": 16,
+          "positive": 9,
+          "neutral": 5
+        }
+      },
+      "theme_breakdown": {
+        "appointment_access": {
+          "count": 10,
+          "percentage": 33.3,
+          "examples": [
+            {
+              "source": "Google Review",
+              "rating": "2",
+              "excerpt": "Waited 3 weeks for an appointment. Eventually gave up and went to Bright Dental down the road. Much easier to book there...",
+              "sentiment": "negative"
+            },
+            {
+              "source": "Google Review",
+              "rating": "3",
+              "excerpt": "Decent dentist but really hard to get an appointment. I had to wait 4 weeks for a simple cleaning. They need more slots.",
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        "outdated_digital": {
+          "count": 8,
+          "percentage": 26.7,
+          "examples": [
+            {
+              "source": "Google Review",
+              "rating": "1",
+              "excerpt": "Tried to book online, website is completely outdated. Couldn't find the booking page. Called 4 times before someone answ...",
+              "sentiment": "negative"
+            },
+            {
+              "source": "Google Review",
+              "rating": "3",
+              "excerpt": "Good dentist but prices feel high and the website doesn't show a price list. Booking is a pain, no online option.",
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        "slow_response": {
+          "count": 6,
+          "percentage": 20.0,
+          "examples": [
+            {
+              "source": "Google Review",
+              "rating": "2",
+              "excerpt": "Had a filling done and the experience was just awful. No follow-up, no check-in message. Feels like they don't care once...",
+              "sentiment": "negative"
+            },
+            {
+              "source": "Google Review",
+              "rating": "2",
+              "excerpt": "Slow response to emails. Asked about a quote for whitening 3 times before getting an answer. The work itself was fine bu...",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        "other": {
+          "count": 3,
+          "percentage": 10.0,
+          "examples": [
+            {
+              "source": "Google Review",
+              "rating": "5",
+              "excerpt": "Brilliant service as always. Dr. Smile Dublin team are so professional and friendly. Highly recommend!",
+              "sentiment": "positive"
+            },
+            {
+              "source": "Email",
+              "excerpt": "Moving back to Dublin, want to rebook - how do I do this?",
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        "communication": {
+          "count": 2,
+          "percentage": 6.7,
+          "examples": [
+            {
+              "source": "Google Review",
+              "rating": "5",
+              "excerpt": "Such a professional team! My braces journey has been fantastic. Regular updates and reminders, always on time. 10/10",
+              "sentiment": "positive"
+            },
+            {
+              "source": "SMS Reply",
+              "excerpt": "Appointment reminder was helpful, thanks",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        "pricing_transparency": {
+          "count": 1,
+          "percentage": 3.3,
+          "examples": [
+            {
+              "source": "Google Review",
+              "rating": "5",
+              "excerpt": "Love this place. Been coming for years. Always feel well looked after. Dr. Murphy is brilliant.",
+              "sentiment": "positive"
+            }
+          ]
+        }
+      },
+      "insight": "33.3% of negative feedback relates to 'appointment access'. Average Google rating: 3.07/5.",
+      "recommended_actions": [
+        "Address appointment access as top priority",
+        "Modernise online booking system",
+        "Implement post-visit follow-up SMS",
+        "Monitor competitor same-day booking advantage"
+      ]
+    },
+    "access": {
+      "agent": "AccessAgent",
+      "generated_at": "2026-03-24 10:35:45",
+      "summary": {
+        "total_slots": 25,
+        "confirmed": 11,
+        "available": 13,
+        "cancelled": 1,
+        "utilisation_pct": 44.0,
+        "cancellation_rate": 4.0
+      },
+      "peak_days": [
+        [
+          "Wednesday",
+          6
+        ],
+        [
+          "Thursday",
+          5
+        ],
+        [
+          "Friday",
+          5
+        ]
+      ],
+      "popular_appointment_types": [
+        [
+          "General Checkup",
+          3
+        ],
+        [
+          "Cleaning",
+          3
+        ],
+        [
+          "Fillings",
+          2
+        ],
+        [
+          "Orthodontics Review",
+          1
+        ],
+        [
+          "Fillings Review",
+          1
+        ]
+      ],
+      "available_slots": [
+        {
+          "date": "2026-03-25",
+          "time": "11:30",
+          "duration": "30 mins",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-25",
+          "time": "15:30",
+          "duration": "30 mins",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-26",
+          "time": "10:30",
+          "duration": "45 mins",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-26",
+          "time": "14:00",
+          "duration": "45 mins",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-27",
+          "time": "10:30",
+          "duration": "60 mins",
+          "type": "Whitening"
+        },
+        {
+          "date": "2026-03-27",
+          "time": "14:00",
+          "duration": "45 mins",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-27",
+          "time": "15:30",
+          "duration": "30 mins",
+          "type": "Emergency"
+        },
+        {
+          "date": "2026-03-28",
+          "time": "11:00",
+          "duration": "60 mins",
+          "type": "Cleaning"
+        },
+        {
+          "date": "2026-03-28",
+          "time": "15:00",
+          "duration": "45 mins",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-31",
+          "time": "09:00",
+          "duration": "45 mins",
+          "type": "General Checkup"
+        }
+      ],
+      "same_day_candidates": [
+        {
+          "date": "2026-03-25",
+          "time": "11:30",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-25",
+          "time": "15:30",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-26",
+          "time": "10:30",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-26",
+          "time": "14:00",
+          "type": "General Checkup"
+        },
+        {
+          "date": "2026-03-27",
+          "time": "14:00",
+          "type": "General Checkup"
+        }
+      ],
+      "smart_waitlist": [
+        {
+          "patient_id": "P002",
+          "name": "Sarah O'Brien",
+          "email": "sarah.obrien@gmail.com",
+          "phone": "+353872345678",
+          "status": "inactive_6m",
+          "last_visit": "2024-09-03",
+          "nps_score": 5,
+          "priority_score": 10.7
+        },
+        {
+          "patient_id": "P016",
+          "name": "Michael O'Connor",
+          "email": "michael.oconnor@gmail.com",
+          "phone": "+353876666666",
+          "status": "inactive_6m",
+          "last_visit": "2024-08-08",
+          "nps_score": 5,
+          "priority_score": 10.7
+        },
+        {
+          "patient_id": "P019",
+          "name": "Maeve Connolly",
+          "email": "maeve.connolly@gmail.com",
+          "phone": "+353879999999",
+          "status": "inactive_3m",
+          "last_visit": "2024-11-11",
+          "nps_score": 7,
+          "priority_score": 9.9
+        },
+        {
+          "patient_id": "P012",
+          "name": "Declan Ryan",
+          "email": "declan.ryan@gmail.com",
+          "phone": "+353872222222",
+          "status": "inactive_9m",
+          "last_visit": "2024-07-19",
+          "nps_score": 5,
+          "priority_score": 9.8
+        },
+        {
+          "patient_id": "P009",
+          "name": "Roisin McCarthy",
+          "email": "roisin.mccarthy@gmail.com",
+          "phone": "+353879012345",
+          "status": "inactive_3m",
+          "last_visit": "2024-12-05",
+          "nps_score": 6,
+          "priority_score": 9.4
+        },
+        {
+          "patient_id": "P005",
+          "name": "Conor Kelly",
+          "email": "conor.kelly@gmail.com",
+          "phone": "+353875678901",
+          "status": "inactive_9m",
+          "last_visit": "2024-06-15",
+          "nps_score": 4,
+          "priority_score": 9.3
+        },
+        {
+          "patient_id": "P014",
+          "name": "Patrick Dolan",
+          "email": "patrick.dolan@gmail.com",
+          "phone": "+353874444444",
+          "status": "inactive_12m",
+          "last_visit": "2024-01-25",
+          "nps_score": 4,
+          "priority_score": 8.4
+        },
+        {
+          "patient_id": "P003",
+          "name": "Liam Walsh",
+          "email": "liam.walsh@gmail.com",
+          "phone": "+353873456789",
+          "status": "inactive_12m",
+          "last_visit": "2023-11-20",
+          "nps_score": 3,
+          "priority_score": 7.9
+        },
+        {
+          "patient_id": "P010",
+          "name": "Sean Gallagher",
+          "email": "sean.gallagher@gmail.com",
+          "phone": "+353870123456",
+          "status": "inactive_12m",
+          "last_visit": "2023-08-30",
+          "nps_score": 3,
+          "priority_score": 7.9
+        },
+        {
+          "patient_id": "P007",
+          "name": "Cian Farrell",
+          "email": "cian.farrell@gmail.com",
+          "phone": "+353877890123",
+          "status": "inactive_12m",
+          "last_visit": "2024-03-10",
+          "nps_score": 2,
+          "priority_score": 7.4
+        }
+      ],
+      "recommendations": [
+        "Reserve 5 same-day emergency slots per week",
+        "Contact top 5 waitlist patients for available slots",
+        "Cancellation rate is 4.0% \u2014 implement 48-hr reminder to reduce no-shows",
+        "Block 2 same-day slots each morning for walk-ins / short-notice bookings"
+      ],
+      "auto_messages": [
+        {
+          "to": "Sarah O'Brien",
+          "phone": "+353872345678",
+          "message": "Hi Sarah, Smile Dublin here! We have appointments available this week \u2014 would you like to book? Reply YES or call us at 01-XXXXXXX \ud83d\ude0a"
+        },
+        {
+          "to": "Michael O'Connor",
+          "phone": "+353876666666",
+          "message": "Hi Michael, Smile Dublin here! We have appointments available this week \u2014 would you like to book? Reply YES or call us at 01-XXXXXXX \ud83d\ude0a"
+        },
+        {
+          "to": "Maeve Connolly",
+          "phone": "+353879999999",
+          "message": "Hi Maeve, Smile Dublin here! We have appointments available this week \u2014 would you like to book? Reply YES or call us at 01-XXXXXXX \ud83d\ude0a"
+        }
+      ]
+    },
+    "communication": {
+      "agent": "CommunicationAgent",
+      "generated_at": "2026-03-24 10:35:45",
+      "summary": {
+        "recall_reminders": 15,
+        "post_visit_followups": 0,
+        "reengagement_messages": 0,
+        "total_messages_queued": 15
+      },
+      "campaigns": {
+        "recall_reminders": [
+          {
+            "type": "recall_reminder",
+            "patient_id": "P002",
+            "name": "Sarah O'Brien",
+            "channel": "SMS",
+            "to": "+353872345678",
+            "subject": "Time for your dental check-up!",
+            "message": "Hi Sarah, it's been 19 months since your last visit to Smile Dublin! Time for your Whitening \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+            "priority": "high"
+          },
+          {
+            "type": "recall_reminder",
+            "patient_id": "P003",
+            "name": "Liam Walsh",
+            "channel": "SMS",
+            "to": "+353873456789",
+            "subject": "Time for your dental check-up!",
+            "message": "Hi Liam, it's been 28 months since your last visit to Smile Dublin! Time for your Orthodontics \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+            "priority": "high"
+          },
+          {
+            "type": "recall_reminder",
+            "patient_id": "P005",
+            "name": "Conor Kelly",
+            "channel": "SMS",
+            "to": "+353875678901",
+            "subject": "Time for your dental check-up!",
+            "message": "Hi Conor, it's been 21 months since your last visit to Smile Dublin! Time for your Emergency \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+            "priority": "high"
+          },
+          {
+            "type": "recall_reminder",
+            "patient_id": "P007",
+            "name": "Cian Farrell",
+            "channel": "SMS",
+            "to": "+353877890123",
+            "subject": "Time for your dental check-up!",
+            "message": "Hi Cian, it's been 24 months since your last visit to Smile Dublin! Time for your Consultation \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+            "priority": "high"
+          },
+          {
+            "type": "recall_reminder",
+            "patient_id": "P009",
+            "name": "Roisin McCarthy",
+            "channel": "SMS",
+            "to": "+353879012345",
+            "subject": "Time for your dental check-up!",
+            "message": "Hi Roisin, it's been 16 months since your last visit to Smile Dublin! Time for your Cleaning \u2014 book online: smiledublin.ie/book or call 01-XXXXXXX \ud83e\uddb7",
+            "priority": "high"
+          }
+        ],
+        "post_visit_followups": [],
+        "reengagement": []
+      },
+      "insights": [
+        "15 patients are overdue for a recall check-up",
+        "0 inactive patients targeted for re-engagement",
+        "0 post-visit follow-ups ready to send today"
+      ],
+      "recommended_schedule": {
+        "recall_reminders": "Send every Monday 9am",
+        "post_visit_followups": "Send same evening as appointment",
+        "reengagement": "Send first Tuesday of each month"
+      }
+    },
+    "reactivation": {
+      "agent": "ReactivationAgent",
+      "generated_at": "2026-03-24 10:35:45",
+      "summary": {
+        "total_inactive": 11,
+        "segment_6_to_12_months": 0,
+        "segment_12_plus_months": 11,
+        "expected_reactivation_rate": "10-15%",
+        "estimated_patients_recovered": 1
+      },
+      "segments": {
+        "6_to_12_months": {
+          "patients": [],
+          "ab_split": {
+            "variant_a": 0,
+            "variant_b": 0
+          },
+          "strategy": "Highlight improved booking + same-day slots",
+          "channel": "SMS primary, Email secondary",
+          "send_schedule": "Tuesday 10am"
+        },
+        "12_plus_months": {
+          "patients": [
+            {
+              "patient_id": "P019",
+              "name": "Maeve Connolly",
+              "email": "maeve.connolly@gmail.com",
+              "phone": "+353879999999",
+              "last_visit": "2024-11-11",
+              "months_inactive": 16.4,
+              "nps_score": 7,
+              "treatment_type": "Cleaning",
+              "ab_variant": "variant_a",
+              "message": "Hi Maeve, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            },
+            {
+              "patient_id": "P009",
+              "name": "Roisin McCarthy",
+              "email": "roisin.mccarthy@gmail.com",
+              "phone": "+353879012345",
+              "last_visit": "2024-12-05",
+              "months_inactive": 15.6,
+              "nps_score": 6,
+              "treatment_type": "Cleaning",
+              "ab_variant": "variant_b",
+              "message": "Hi Roisin, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+            },
+            {
+              "patient_id": "P002",
+              "name": "Sarah O'Brien",
+              "email": "sarah.obrien@gmail.com",
+              "phone": "+353872345678",
+              "last_visit": "2024-09-03",
+              "months_inactive": 18.7,
+              "nps_score": 5,
+              "treatment_type": "Whitening",
+              "ab_variant": "variant_b",
+              "message": "Hi Sarah, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+            },
+            {
+              "patient_id": "P012",
+              "name": "Declan Ryan",
+              "email": "declan.ryan@gmail.com",
+              "phone": "+353872222222",
+              "last_visit": "2024-07-19",
+              "months_inactive": 20.2,
+              "nps_score": 5,
+              "treatment_type": "Whitening",
+              "ab_variant": "variant_b",
+              "message": "Hi Declan, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+            },
+            {
+              "patient_id": "P016",
+              "name": "Michael O'Connor",
+              "email": "michael.oconnor@gmail.com",
+              "phone": "+353876666666",
+              "last_visit": "2024-08-08",
+              "months_inactive": 19.5,
+              "nps_score": 5,
+              "treatment_type": "General Checkup",
+              "ab_variant": "variant_a",
+              "message": "Hi Michael, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            },
+            {
+              "patient_id": "P005",
+              "name": "Conor Kelly",
+              "email": "conor.kelly@gmail.com",
+              "phone": "+353875678901",
+              "last_visit": "2024-06-15",
+              "months_inactive": 21.3,
+              "nps_score": 4,
+              "treatment_type": "Emergency",
+              "ab_variant": "variant_a",
+              "message": "Hi Conor, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            },
+            {
+              "patient_id": "P014",
+              "name": "Patrick Dolan",
+              "email": "patrick.dolan@gmail.com",
+              "phone": "+353874444444",
+              "last_visit": "2024-01-25",
+              "months_inactive": 26.0,
+              "nps_score": 4,
+              "treatment_type": "Root Canal",
+              "ab_variant": "variant_a",
+              "message": "Hi Patrick, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            },
+            {
+              "patient_id": "P003",
+              "name": "Liam Walsh",
+              "email": "liam.walsh@gmail.com",
+              "phone": "+353873456789",
+              "last_visit": "2023-11-20",
+              "months_inactive": 28.1,
+              "nps_score": 3,
+              "treatment_type": "Orthodontics",
+              "ab_variant": "variant_a",
+              "message": "Hi Liam, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            },
+            {
+              "patient_id": "P010",
+              "name": "Sean Gallagher",
+              "email": "sean.gallagher@gmail.com",
+              "phone": "+353870123456",
+              "last_visit": "2023-08-30",
+              "months_inactive": 30.8,
+              "nps_score": 3,
+              "treatment_type": "Crowns",
+              "ab_variant": "variant_b",
+              "message": "Hi Sean, friendly reminder from Smile Dublin \ud83d\udc99 Your dental health is important! We're offering a complimentary check-up consultation for returning patients. Call 01-XXXXXXX or book online."
+            },
+            {
+              "patient_id": "P007",
+              "name": "Cian Farrell",
+              "email": "cian.farrell@gmail.com",
+              "phone": "+353877890123",
+              "last_visit": "2024-03-10",
+              "months_inactive": 24.5,
+              "nps_score": 2,
+              "treatment_type": "Consultation",
+              "ab_variant": "variant_a",
+              "message": "Hi Cian, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            },
+            {
+              "patient_id": "P018",
+              "name": "Brian Sheridan",
+              "email": "brian.sheridan@gmail.com",
+              "phone": "+353878888888",
+              "last_visit": "2023-05-12",
+              "months_inactive": 34.4,
+              "nps_score": 2,
+              "treatment_type": "Bridges",
+              "ab_variant": "variant_a",
+              "message": "Hi Brian, we miss you at Smile Dublin! It's been over a year \u2014 a lot has changed here. New extended hours, easier booking, and same-day slots. We'd love to welcome you back: smiledublin.ie/book"
+            }
+          ],
+          "ab_split": {
+            "variant_a": 7,
+            "variant_b": 4
+          },
+          "strategy": "Re-introduce practice with offer/hook",
+          "channel": "SMS + Email",
+          "send_schedule": "Wednesday 11am"
+        }
+      },
+      "ab_test_plan": {
+        "metric": "Booking conversion rate",
+        "duration": "4 weeks",
+        "success_threshold": "Variant with >2% higher conversion wins",
+        "notes": "Track using unique booking link per variant"
+      },
+      "insights": [
+        "0 patients inactive 6-12 months \u2014 highest chance of recovery",
+        "11 patients inactive 12+ months \u2014 need stronger hook",
+        "Patients with NPS \u2265 7 are priority \u2014 already have goodwill"
+      ]
+    },
+    "digital_presence": {
+      "agent": "DigitalPresenceAgent",
+      "generated_at": "2026-03-24 10:35:45",
+      "blog_post_this_week": {
+        "title": "5 Signs You Might Need a Filling",
+        "slug": "signs-you-need-a-filling",
+        "intro": "Cavities don't always hurt \u2014 at least not at first. Knowing the early warning signs can save you from more costly treatment later on.",
+        "sections": [
+          "Tooth sensitivity to hot or cold",
+          "Visible holes or dark spots",
+          "Pain when biting or chewing",
+          "Food getting stuck in the same spot",
+          "When to call your dentist"
+        ],
+        "seo_keywords": [
+          "dental filling Dublin",
+          "cavity symptoms",
+          "dentist Dublin"
+        ],
+        "call_to_action": "Concerned about a tooth? Book a same-day consultation \u2192",
+        "publish_date": "2026-03-24",
+        "estimated_read_time": "3 minutes",
+        "word_count_target": 600
+      },
+      "seo_issues": [
+        {
+          "issue": "No booking CTA on homepage",
+          "priority": "high",
+          "fix": "Add 'Book Now' button above the fold"
+        },
+        {
+          "issue": "Page load speed > 4 seconds on mobile",
+          "priority": "high",
+          "fix": "Compress images, enable caching"
+        },
+        {
+          "issue": "Missing meta descriptions on 3 pages",
+          "priority": "medium",
+          "fix": "Add keyword-rich meta descriptions"
+        },
+        {
+          "issue": "No Google Business profile posts in 3 months",
+          "priority": "medium",
+          "fix": "Post weekly update with booking link"
+        },
+        {
+          "issue": "Booking page not mobile-friendly",
+          "priority": "high",
+          "fix": "Rebuild booking form for mobile"
+        }
+      ],
+      "website_updates": {
+        "homepage": {
+          "needed": [
+            "Add 'Book Online' button (primary CTA)",
+            "Update hero image \u2014 current one looks dated",
+            "Add Google Reviews widget (current rating badge)",
+            "List same-day appointment availability"
+          ]
+        },
+        "services_page": {
+          "services": [
+            {
+              "name": "General Check-Up & Clean",
+              "price_range": "\u20ac60\u2013\u20ac80",
+              "duration": "45 mins"
+            },
+            {
+              "name": "Teeth Whitening",
+              "price_range": "\u20ac250\u2013\u20ac350",
+              "duration": "60 mins"
+            },
+            {
+              "name": "Fillings (Composite)",
+              "price_range": "\u20ac80\u2013\u20ac150",
+              "duration": "45 mins"
+            },
+            {
+              "name": "Root Canal",
+              "price_range": "\u20ac350\u2013\u20ac600",
+              "duration": "90 mins"
+            },
+            {
+              "name": "Orthodontics / Braces",
+              "price_range": "\u20ac2,000\u2013\u20ac5,000",
+              "duration": "Ongoing"
+            },
+            {
+              "name": "Crowns",
+              "price_range": "\u20ac500\u2013\u20ac900",
+              "duration": "2 visits"
+            },
+            {
+              "name": "Bridges",
+              "price_range": "\u20ac600\u2013\u20ac1,200",
+              "duration": "2 visits"
+            },
+            {
+              "name": "Emergency Appointment",
+              "price_range": "\u20ac80\u2013\u20ac120",
+              "duration": "30 mins"
+            }
+          ],
+          "note": "Price ranges added for transparency \u2014 reduces pre-call friction"
+        },
+        "faqs_page": {
+          "faqs": [
+            {
+              "q": "How do I book an appointment?",
+              "a": "You can book online at smiledublin.ie/book, call us at 01-XXXXXXX, or reply to any SMS reminder."
+            },
+            {
+              "q": "Do you offer same-day appointments?",
+              "a": "Yes! We keep daily same-day slots available for urgent cases. Call us first thing in the morning."
+            },
+            {
+              "q": "What insurance do you accept?",
+              "a": "We accept VHI, Laya Healthcare, Irish Life, and most major dental plans. We also offer payment plans."
+            },
+            {
+              "q": "How do I know when I'm due for a check-up?",
+              "a": "We'll send you an SMS reminder when you're due. You can also book directly online any time."
+            },
+            {
+              "q": "What are your opening hours?",
+              "a": "Mon\u2013Fri: 8am\u20136pm. Saturday: 9am\u20132pm. Emergency slots available on request."
+            }
+          ]
+        },
+        "opening_hours": {
+          "monday_friday": "8:00am \u2013 6:00pm",
+          "saturday": "9:00am \u2013 2:00pm",
+          "sunday": "Closed",
+          "emergency": "Call 01-XXXXXXX for out-of-hours emergencies"
+        }
+      },
+      "google_business_post": {
+        "text": "\ud83e\uddb7 Same-day dental appointments now available at Smile Dublin! No long waits \u2014 book online in under 60 seconds. New patients welcome. Call 01-XXXXXXX or visit smiledublin.ie/book",
+        "cta": "Book online",
+        "link": "https://smiledublin.ie/book",
+        "recommended_frequency": "Weekly"
+      },
+      "booking_tool_recommendation": {
+        "tool": "Calendly (free tier)",
+        "link": "calendly.com",
+        "embed": "Embed on website + link in Google Maps, SMS, email signatures",
+        "backup": "Google Forms as fallback if Calendly unavailable"
+      },
+      "insights": [
+        "3 high-priority SEO issues need immediate attention",
+        "No online booking = losing patients to competitors daily",
+        "Weekly blog posts improve local SEO within 4\u20138 weeks",
+        "Google Business profile posts increase click-through from Maps"
+      ]
+    },
+    "reputation": {
+      "agent": "ReputationAgent",
+      "generated_at": "2026-03-24 10:35:45",
+      "summary": {
+        "current_google_rating": 3.07,
+        "target_rating": 4.6,
+        "total_reviews": 15,
+        "unresponded_reviews": 10,
+        "negative_reviews": 6,
+        "positive_reviews": 6,
+        "reviews_needed_to_reach_target": 58
+      },
+      "review_responses": [
+        {
+          "review_id": "R001",
+          "rating": "2",
+          "original_text": "Waited 3 weeks for an appointment. Eventually gave up and went to Bright Dental down the road. Much ...",
+          "drafted_response": "We're really sorry to hear about your experience, Patient P003. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+          "responded": false,
+          "action_needed": true
+        },
+        {
+          "review_id": "R003",
+          "rating": "1",
+          "original_text": "Tried to book online, website is completely outdated. Couldn't find the booking page. Called 4 times...",
+          "drafted_response": "We're really sorry to hear about your experience, Patient P007. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+          "responded": false,
+          "action_needed": true
+        },
+        {
+          "review_id": "R004",
+          "rating": "2",
+          "original_text": "Had a filling done and the experience was just awful. No follow-up, no check-in message. Feels like ...",
+          "drafted_response": "We're really sorry to hear about your experience, Patient P018. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+          "responded": false,
+          "action_needed": true
+        },
+        {
+          "review_id": "R006",
+          "rating": "3",
+          "original_text": "Decent dentist but really hard to get an appointment. I had to wait 4 weeks for a simple cleaning. T...",
+          "drafted_response": "Thanks for your feedback, Patient P005. We're glad the treatment went well and we take your comments on board. We're always working to improve \u2014 please don't hesitate to reach out directly at hello@smiledublin.ie if we can do anything better. \u2014 The Smile Dublin Team",
+          "responded": false,
+          "action_needed": true
+        },
+        {
+          "review_id": "R007",
+          "rating": "2",
+          "original_text": "Slow response to emails. Asked about a quote for whitening 3 times before getting an answer. The wor...",
+          "drafted_response": "We're really sorry to hear about your experience, Patient P002. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+          "responded": false,
+          "action_needed": true
+        }
+      ],
+      "review_request_targets": [
+        {
+          "patient_id": "P001",
+          "name": "John Murphy",
+          "phone": "+353871234567",
+          "message": "Hi John, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+        },
+        {
+          "patient_id": "P004",
+          "name": "Emma Byrne",
+          "phone": "+353874567890",
+          "message": "Hi Emma, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+        },
+        {
+          "patient_id": "P006",
+          "name": "Aoife Doyle",
+          "phone": "+353876789012",
+          "message": "Hi Aoife, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+        },
+        {
+          "patient_id": "P008",
+          "name": "Niamh Hennessy",
+          "phone": "+353878901234",
+          "message": "Hi Niamh, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+        },
+        {
+          "patient_id": "P011",
+          "name": "Fiona Burke",
+          "phone": "+353871111111",
+          "message": "Hi Fiona, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+        }
+      ],
+      "internal_alerts": [
+        {
+          "patient_id": "P002",
+          "name": "Sarah O'Brien",
+          "nps_score": 5,
+          "email": "sarah.obrien@gmail.com",
+          "phone": "+353872345678",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "medium"
+        },
+        {
+          "patient_id": "P003",
+          "name": "Liam Walsh",
+          "nps_score": 3,
+          "email": "liam.walsh@gmail.com",
+          "phone": "+353873456789",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "high"
+        },
+        {
+          "patient_id": "P005",
+          "name": "Conor Kelly",
+          "nps_score": 4,
+          "email": "conor.kelly@gmail.com",
+          "phone": "+353875678901",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "medium"
+        },
+        {
+          "patient_id": "P007",
+          "name": "Cian Farrell",
+          "nps_score": 2,
+          "email": "cian.farrell@gmail.com",
+          "phone": "+353877890123",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "high"
+        },
+        {
+          "patient_id": "P010",
+          "name": "Sean Gallagher",
+          "nps_score": 3,
+          "email": "sean.gallagher@gmail.com",
+          "phone": "+353870123456",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "high"
+        },
+        {
+          "patient_id": "P012",
+          "name": "Declan Ryan",
+          "nps_score": 5,
+          "email": "declan.ryan@gmail.com",
+          "phone": "+353872222222",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "medium"
+        },
+        {
+          "patient_id": "P014",
+          "name": "Patrick Dolan",
+          "nps_score": 4,
+          "email": "patrick.dolan@gmail.com",
+          "phone": "+353874444444",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "medium"
+        },
+        {
+          "patient_id": "P016",
+          "name": "Michael O'Connor",
+          "nps_score": 5,
+          "email": "michael.oconnor@gmail.com",
+          "phone": "+353876666666",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "medium"
+        },
+        {
+          "patient_id": "P018",
+          "name": "Brian Sheridan",
+          "nps_score": 2,
+          "email": "brian.sheridan@gmail.com",
+          "phone": "+353878888888",
+          "recommendation": "Contact personally before next appointment",
+          "risk": "high"
+        }
+      ],
+      "rating_recovery_plan": {
+        "current": 3.07,
+        "target": 4.6,
+        "weeks_estimated": 6,
+        "strategy": [
+          "Request reviews from 9 happy patients this week",
+          "Respond to 10 unresponded reviews",
+          "Address 9 at-risk patients before they leave negative reviews",
+          "Add review request to post-visit SMS automation"
+        ]
+      },
+      "insights": [
+        "Current rating: 3.07/5 \u2014 target: 4.6/5",
+        "Need ~58 more 5-star reviews to reach target",
+        "10 reviews have received no response \u2014 bad for SEO & trust",
+        "9 active patients at risk of negative review"
+      ]
+    }
+  }
+}

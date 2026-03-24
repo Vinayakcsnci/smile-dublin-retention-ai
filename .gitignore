@@ -1,36 +1,7 @@
-# Python
+node_modules/
+node_modules_local/
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
-.Python
-*.egg
-*.egg-info/
-dist/
-build/
-*.so
-.venv/
-venv/
-env/
-
-# Node
-node_modules/
-package-lock.json
-npm-debug.log*
-
-# Reports (generated at runtime)
-reports/*.json
-
-# Config secrets
 .env
-.env.local
-*.key
-
-# OS
-.DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
-.idea/
-*.swp
+*.log

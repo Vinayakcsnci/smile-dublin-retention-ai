@@ -1,0 +1,124 @@
+{
+  "agent": "FeedbackAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "summary": {
+    "total_feedback_items": 30,
+    "average_google_rating": 3.07,
+    "top_issue": "appointment_access",
+    "top_issue_percentage": 33.3,
+    "sentiment_breakdown": {
+      "negative": 16,
+      "positive": 9,
+      "neutral": 5
+    }
+  },
+  "theme_breakdown": {
+    "appointment_access": {
+      "count": 10,
+      "percentage": 33.3,
+      "examples": [
+        {
+          "source": "Google Review",
+          "rating": "2",
+          "excerpt": "Waited 3 weeks for an appointment. Eventually gave up and went to Bright Dental down the road. Much easier to book there...",
+          "sentiment": "negative"
+        },
+        {
+          "source": "Google Review",
+          "rating": "3",
+          "excerpt": "Decent dentist but really hard to get an appointment. I had to wait 4 weeks for a simple cleaning. They need more slots.",
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    "outdated_digital": {
+      "count": 8,
+      "percentage": 26.7,
+      "examples": [
+        {
+          "source": "Google Review",
+          "rating": "1",
+          "excerpt": "Tried to book online, website is completely outdated. Couldn't find the booking page. Called 4 times before someone answ...",
+          "sentiment": "negative"
+        },
+        {
+          "source": "Google Review",
+          "rating": "3",
+          "excerpt": "Good dentist but prices feel high and the website doesn't show a price list. Booking is a pain, no online option.",
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    "slow_response": {
+      "count": 6,
+      "percentage": 20.0,
+      "examples": [
+        {
+          "source": "Google Review",
+          "rating": "2",
+          "excerpt": "Had a filling done and the experience was just awful. No follow-up, no check-in message. Feels like they don't care once...",
+          "sentiment": "negative"
+        },
+        {
+          "source": "Google Review",
+          "rating": "2",
+          "excerpt": "Slow response to emails. Asked about a quote for whitening 3 times before getting an answer. The work itself was fine bu...",
+          "sentiment": "negative"
+        }
+      ]
+    },
+    "other": {
+      "count": 3,
+      "percentage": 10.0,
+      "examples": [
+        {
+          "source": "Google Review",
+          "rating": "5",
+          "excerpt": "Brilliant service as always. Dr. Smile Dublin team are so professional and friendly. Highly recommend!",
+          "sentiment": "positive"
+        },
+        {
+          "source": "Email",
+          "excerpt": "Moving back to Dublin, want to rebook - how do I do this?",
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    "communication": {
+      "count": 2,
+      "percentage": 6.7,
+      "examples": [
+        {
+          "source": "Google Review",
+          "rating": "5",
+          "excerpt": "Such a professional team! My braces journey has been fantastic. Regular updates and reminders, always on time. 10/10",
+          "sentiment": "positive"
+        },
+        {
+          "source": "SMS Reply",
+          "excerpt": "Appointment reminder was helpful, thanks",
+          "sentiment": "positive"
+        }
+      ]
+    },
+    "pricing_transparency": {
+      "count": 1,
+      "percentage": 3.3,
+      "examples": [
+        {
+          "source": "Google Review",
+          "rating": "5",
+          "excerpt": "Love this place. Been coming for years. Always feel well looked after. Dr. Murphy is brilliant.",
+          "sentiment": "positive"
+        }
+      ]
+    }
+  },
+  "insight": "33.3% of negative feedback relates to 'appointment access'. Average Google rating: 3.07/5.",
+  "recommended_actions": [
+    "Address appointment access as top priority",
+    "Modernise online booking system",
+    "Implement post-visit follow-up SMS",
+    "Monitor competitor same-day booking advantage"
+  ]
+}

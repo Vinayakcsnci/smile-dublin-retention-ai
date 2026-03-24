@@ -1,0 +1,187 @@
+{
+  "agent": "ReputationAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "summary": {
+    "current_google_rating": 3.07,
+    "target_rating": 4.6,
+    "total_reviews": 15,
+    "unresponded_reviews": 10,
+    "negative_reviews": 6,
+    "positive_reviews": 6,
+    "reviews_needed_to_reach_target": 58
+  },
+  "review_responses": [
+    {
+      "review_id": "R001",
+      "rating": "2",
+      "original_text": "Waited 3 weeks for an appointment. Eventually gave up and went to Bright Dental down the road. Much ...",
+      "drafted_response": "We're really sorry to hear about your experience, Patient P003. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+      "responded": false,
+      "action_needed": true
+    },
+    {
+      "review_id": "R003",
+      "rating": "1",
+      "original_text": "Tried to book online, website is completely outdated. Couldn't find the booking page. Called 4 times...",
+      "drafted_response": "We're really sorry to hear about your experience, Patient P007. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+      "responded": false,
+      "action_needed": true
+    },
+    {
+      "review_id": "R004",
+      "rating": "2",
+      "original_text": "Had a filling done and the experience was just awful. No follow-up, no check-in message. Feels like ...",
+      "drafted_response": "We're really sorry to hear about your experience, Patient P018. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+      "responded": false,
+      "action_needed": true
+    },
+    {
+      "review_id": "R006",
+      "rating": "3",
+      "original_text": "Decent dentist but really hard to get an appointment. I had to wait 4 weeks for a simple cleaning. T...",
+      "drafted_response": "Thanks for your feedback, Patient P005. We're glad the treatment went well and we take your comments on board. We're always working to improve \u2014 please don't hesitate to reach out directly at hello@smiledublin.ie if we can do anything better. \u2014 The Smile Dublin Team",
+      "responded": false,
+      "action_needed": true
+    },
+    {
+      "review_id": "R007",
+      "rating": "2",
+      "original_text": "Slow response to emails. Asked about a quote for whitening 3 times before getting an answer. The wor...",
+      "drafted_response": "We're really sorry to hear about your experience, Patient P002. This is not the standard we hold ourselves to and we'd genuinely like the opportunity to make it right. Please contact us directly at hello@smiledublin.ie or call 01-XXXXXXX so we can discuss this personally. Thank you for letting us know. \u2014 The Smile Dublin Team",
+      "responded": false,
+      "action_needed": true
+    }
+  ],
+  "review_request_targets": [
+    {
+      "patient_id": "P001",
+      "name": "John Murphy",
+      "phone": "+353871234567",
+      "message": "Hi John, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+    },
+    {
+      "patient_id": "P004",
+      "name": "Emma Byrne",
+      "phone": "+353874567890",
+      "message": "Hi Emma, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+    },
+    {
+      "patient_id": "P006",
+      "name": "Aoife Doyle",
+      "phone": "+353876789012",
+      "message": "Hi Aoife, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+    },
+    {
+      "patient_id": "P008",
+      "name": "Niamh Hennessy",
+      "phone": "+353878901234",
+      "message": "Hi Niamh, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+    },
+    {
+      "patient_id": "P011",
+      "name": "Fiona Burke",
+      "phone": "+353871111111",
+      "message": "Hi Fiona, thanks for visiting Smile Dublin today! \ud83d\ude0a We'd love to hear your feedback \u2014 could you spare 30 seconds to leave us a Google review? It really helps us improve and helps others find us. \ud83d\udc49 https://g.page/smiledublin/review Thank you!"
+    }
+  ],
+  "internal_alerts": [
+    {
+      "patient_id": "P002",
+      "name": "Sarah O'Brien",
+      "nps_score": 5,
+      "email": "sarah.obrien@gmail.com",
+      "phone": "+353872345678",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "medium"
+    },
+    {
+      "patient_id": "P003",
+      "name": "Liam Walsh",
+      "nps_score": 3,
+      "email": "liam.walsh@gmail.com",
+      "phone": "+353873456789",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "high"
+    },
+    {
+      "patient_id": "P005",
+      "name": "Conor Kelly",
+      "nps_score": 4,
+      "email": "conor.kelly@gmail.com",
+      "phone": "+353875678901",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "medium"
+    },
+    {
+      "patient_id": "P007",
+      "name": "Cian Farrell",
+      "nps_score": 2,
+      "email": "cian.farrell@gmail.com",
+      "phone": "+353877890123",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "high"
+    },
+    {
+      "patient_id": "P010",
+      "name": "Sean Gallagher",
+      "nps_score": 3,
+      "email": "sean.gallagher@gmail.com",
+      "phone": "+353870123456",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "high"
+    },
+    {
+      "patient_id": "P012",
+      "name": "Declan Ryan",
+      "nps_score": 5,
+      "email": "declan.ryan@gmail.com",
+      "phone": "+353872222222",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "medium"
+    },
+    {
+      "patient_id": "P014",
+      "name": "Patrick Dolan",
+      "nps_score": 4,
+      "email": "patrick.dolan@gmail.com",
+      "phone": "+353874444444",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "medium"
+    },
+    {
+      "patient_id": "P016",
+      "name": "Michael O'Connor",
+      "nps_score": 5,
+      "email": "michael.oconnor@gmail.com",
+      "phone": "+353876666666",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "medium"
+    },
+    {
+      "patient_id": "P018",
+      "name": "Brian Sheridan",
+      "nps_score": 2,
+      "email": "brian.sheridan@gmail.com",
+      "phone": "+353878888888",
+      "recommendation": "Contact personally before next appointment",
+      "risk": "high"
+    }
+  ],
+  "rating_recovery_plan": {
+    "current": 3.07,
+    "target": 4.6,
+    "weeks_estimated": 6,
+    "strategy": [
+      "Request reviews from 9 happy patients this week",
+      "Respond to 10 unresponded reviews",
+      "Address 9 at-risk patients before they leave negative reviews",
+      "Add review request to post-visit SMS automation"
+    ]
+  },
+  "insights": [
+    "Current rating: 3.07/5 \u2014 target: 4.6/5",
+    "Need ~58 more 5-star reviews to reach target",
+    "10 reviews have received no response \u2014 bad for SEO & trust",
+    "9 active patients at risk of negative review"
+  ]
+}

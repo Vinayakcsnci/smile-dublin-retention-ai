@@ -1,0 +1,262 @@
+{
+  "agent": "AccessAgent",
+  "generated_at": "2026-03-24 10:35:45",
+  "summary": {
+    "total_slots": 25,
+    "confirmed": 11,
+    "available": 13,
+    "cancelled": 1,
+    "utilisation_pct": 44.0,
+    "cancellation_rate": 4.0
+  },
+  "peak_days": [
+    [
+      "Wednesday",
+      6
+    ],
+    [
+      "Thursday",
+      5
+    ],
+    [
+      "Friday",
+      5
+    ]
+  ],
+  "popular_appointment_types": [
+    [
+      "General Checkup",
+      3
+    ],
+    [
+      "Cleaning",
+      3
+    ],
+    [
+      "Fillings",
+      2
+    ],
+    [
+      "Orthodontics Review",
+      1
+    ],
+    [
+      "Fillings Review",
+      1
+    ]
+  ],
+  "available_slots": [
+    {
+      "date": "2026-03-25",
+      "time": "11:30",
+      "duration": "30 mins",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "15:30",
+      "duration": "30 mins",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "10:30",
+      "duration": "45 mins",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "14:00",
+      "duration": "45 mins",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "10:30",
+      "duration": "60 mins",
+      "type": "Whitening"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "14:00",
+      "duration": "45 mins",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "15:30",
+      "duration": "30 mins",
+      "type": "Emergency"
+    },
+    {
+      "date": "2026-03-28",
+      "time": "11:00",
+      "duration": "60 mins",
+      "type": "Cleaning"
+    },
+    {
+      "date": "2026-03-28",
+      "time": "15:00",
+      "duration": "45 mins",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "09:00",
+      "duration": "45 mins",
+      "type": "General Checkup"
+    }
+  ],
+  "same_day_candidates": [
+    {
+      "date": "2026-03-25",
+      "time": "11:30",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "15:30",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "10:30",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "14:00",
+      "type": "General Checkup"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "14:00",
+      "type": "General Checkup"
+    }
+  ],
+  "smart_waitlist": [
+    {
+      "patient_id": "P002",
+      "name": "Sarah O'Brien",
+      "email": "sarah.obrien@gmail.com",
+      "phone": "+353872345678",
+      "status": "inactive_6m",
+      "last_visit": "2024-09-03",
+      "nps_score": 5,
+      "priority_score": 10.7
+    },
+    {
+      "patient_id": "P016",
+      "name": "Michael O'Connor",
+      "email": "michael.oconnor@gmail.com",
+      "phone": "+353876666666",
+      "status": "inactive_6m",
+      "last_visit": "2024-08-08",
+      "nps_score": 5,
+      "priority_score": 10.7
+    },
+    {
+      "patient_id": "P019",
+      "name": "Maeve Connolly",
+      "email": "maeve.connolly@gmail.com",
+      "phone": "+353879999999",
+      "status": "inactive_3m",
+      "last_visit": "2024-11-11",
+      "nps_score": 7,
+      "priority_score": 9.9
+    },
+    {
+      "patient_id": "P012",
+      "name": "Declan Ryan",
+      "email": "declan.ryan@gmail.com",
+      "phone": "+353872222222",
+      "status": "inactive_9m",
+      "last_visit": "2024-07-19",
+      "nps_score": 5,
+      "priority_score": 9.8
+    },
+    {
+      "patient_id": "P009",
+      "name": "Roisin McCarthy",
+      "email": "roisin.mccarthy@gmail.com",
+      "phone": "+353879012345",
+      "status": "inactive_3m",
+      "last_visit": "2024-12-05",
+      "nps_score": 6,
+      "priority_score": 9.4
+    },
+    {
+      "patient_id": "P005",
+      "name": "Conor Kelly",
+      "email": "conor.kelly@gmail.com",
+      "phone": "+353875678901",
+      "status": "inactive_9m",
+      "last_visit": "2024-06-15",
+      "nps_score": 4,
+      "priority_score": 9.3
+    },
+    {
+      "patient_id": "P014",
+      "name": "Patrick Dolan",
+      "email": "patrick.dolan@gmail.com",
+      "phone": "+353874444444",
+      "status": "inactive_12m",
+      "last_visit": "2024-01-25",
+      "nps_score": 4,
+      "priority_score": 8.4
+    },
+    {
+      "patient_id": "P003",
+      "name": "Liam Walsh",
+      "email": "liam.walsh@gmail.com",
+      "phone": "+353873456789",
+      "status": "inactive_12m",
+      "last_visit": "2023-11-20",
+      "nps_score": 3,
+      "priority_score": 7.9
+    },
+    {
+      "patient_id": "P010",
+      "name": "Sean Gallagher",
+      "email": "sean.gallagher@gmail.com",
+      "phone": "+353870123456",
+      "status": "inactive_12m",
+      "last_visit": "2023-08-30",
+      "nps_score": 3,
+      "priority_score": 7.9
+    },
+    {
+      "patient_id": "P007",
+      "name": "Cian Farrell",
+      "email": "cian.farrell@gmail.com",
+      "phone": "+353877890123",
+      "status": "inactive_12m",
+      "last_visit": "2024-03-10",
+      "nps_score": 2,
+      "priority_score": 7.4
+    }
+  ],
+  "recommendations": [
+    "Reserve 5 same-day emergency slots per week",
+    "Contact top 5 waitlist patients for available slots",
+    "Cancellation rate is 4.0% \u2014 implement 48-hr reminder to reduce no-shows",
+    "Block 2 same-day slots each morning for walk-ins / short-notice bookings"
+  ],
+  "auto_messages": [
+    {
+      "to": "Sarah O'Brien",
+      "phone": "+353872345678",
+      "message": "Hi Sarah, Smile Dublin here! We have appointments available this week \u2014 would you like to book? Reply YES or call us at 01-XXXXXXX \ud83d\ude0a"
+    },
+    {
+      "to": "Michael O'Connor",
+      "phone": "+353876666666",
+      "message": "Hi Michael, Smile Dublin here! We have appointments available this week \u2014 would you like to book? Reply YES or call us at 01-XXXXXXX \ud83d\ude0a"
+    },
+    {
+      "to": "Maeve Connolly",
+      "phone": "+353879999999",
+      "message": "Hi Maeve, Smile Dublin here! We have appointments available this week \u2014 would you like to book? Reply YES or call us at 01-XXXXXXX \ud83d\ude0a"
+    }
+  ]
+}
