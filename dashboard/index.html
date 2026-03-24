@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smile Dublin — Patient Retention Dashboard</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --teal: #028090;
+      --seafoam: #00A896;
+      --mint: #02C39A;
+      --dark: #1a2332;
+      --card: #ffffff;
+      --bg: #f0f4f8;
+      --text: #1e293b;
+      --muted: #64748b;
+      --red: #ef4444;
+      --amber: #f59e0b;
+      --green: #10b981;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, var(--dark) 0%, #0d4f6e 100%);
+      color: white;
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+    header .brand { display: flex; align-items: center; gap: 12px; }
+    header .logo {
+      width: 44px; height: 44px; background: var(--mint);
+      border-radius: 12px; display: flex; align-items: center;
+      justify-content: center; font-size: 22px;
+    }
+    header h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.3px; }
+    header p { font-size: 13px; opacity: 0.7; margin-top: 2px; }
+    header .badge {
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px; padding: 6px 16px; font-size: 13px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .live-dot {
+      width: 8px; height: 8px; background: var(--mint);
+      border-radius: 50%; animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; } 50% { opacity: 0.4; }
+    }
+
+    /* Layout */
+    .container { max-width: 1280px; margin: 0 auto; padding: 28px 24px; }
+    .section-title {
+      font-size: 13px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1px; color: var(--muted); margin-bottom: 14px;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .kpi-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--teal);
+    }
+    .kpi-card.red::before { background: var(--red); }
+    .kpi-card.amber::before { background: var(--amber); }
+    .kpi-card.green::before { background: var(--green); }
+    .kpi-label { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kpi-value { font-size: 36px; font-weight: 800; color: var(--text); margin: 8px 0 4px; line-height: 1; }
+    .kpi-target { font-size: 12px; color: var(--muted); }
+    .kpi-trend { font-size: 12px; margin-top: 8px; font-weight: 500; }
+    .kpi-trend.up { color: var(--green); }
+    .kpi-trend.down { color: var(--red); }
+    .kpi-trend.neutral { color: var(--muted); }
+    .status-pill {
+      display: inline-block;
+      padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600;
+      margin-top: 6px;
+    }
+    .pill-red { background: #fee2e2; color: #dc2626; }
+    .pill-amber { background: #fef3c7; color: #d97706; }
+    .pill-green { background: #d1fae5; color: #059669; }
+    .pill-teal { background: #ccf2f4; color: #028090; }
+
+    /* Charts Row */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    @media (max-width: 900px) {
+      .charts-grid { grid-template-columns: 1fr; }
+    }
+    .chart-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+    .chart-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 16px; color: var(--text); }
+    .chart-wrap { position: relative; height: 200px; }
+
+    /* Two column layout */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 32px; }
+    @media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+
+    /* Actions */
+    .actions-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+    .action-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .action-item:last-child { border-bottom: none; }
+    .action-rank {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--teal); color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 14px; flex-shrink: 0;
+    }
+    .action-content h4 { font-size: 14px; font-weight: 700; margin-bottom: 3px; }
+    .action-content p { font-size: 12px; color: var(--muted); }
+    .action-meta {
+      display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap;
+    }
+    .tag {
+      padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600;
+    }
+    .tag-impact { background: #e0f2fe; color: #0369a1; }
+    .tag-agent { background: #f3e8ff; color: #7c3aed; }
+    .tag-time { background: #f0fdf4; color: #15803d; }
+
+    /* Waitlist table */
+    .table-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    thead tr { border-bottom: 2px solid var(--border); }
+    th { text-align: left; font-size: 11px; font-weight: 700; text-transform: uppercase;
+         letter-spacing: 0.5px; color: var(--muted); padding: 8px 10px; }
+    td { padding: 10px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+    .patient-name { font-weight: 600; }
+    .patient-status { font-size: 11px; color: var(--muted); }
+
+    /* Causal chain */
+    .chain-card {
+      background: linear-gradient(135deg, var(--dark) 0%, #0d4f6e 100%);
+      color: white;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 32px;
+    }
+    .chain-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 18px; opacity: 0.9; }
+    .chain-steps {
+      display: flex; align-items: center; gap: 0;
+      flex-wrap: wrap; gap: 4px;
+    }
+    .chain-step {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 12px;
+      flex: 1; min-width: 140px;
+      text-align: center;
+    }
+    .chain-arrow {
+      font-size: 18px; opacity: 0.5; padding: 0 4px;
+    }
+    .chain-step strong { display: block; font-size: 11px; opacity: 0.6; margin-bottom: 3px; text-transform: uppercase; }
+
+    /* Insight banner */
+    .insight-banner {
+      background: linear-gradient(135deg, #028090, #00A896);
+      color: white; border-radius: 12px;
+      padding: 16px 20px; margin-bottom: 24px;
+      display: flex; align-items: center; gap: 12px;
+      font-size: 14px; font-weight: 500;
+    }
+    .insight-banner span { font-size: 20px; }
+
+    /* Agent status grid */
+    .agent-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .agent-badge {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 14px;
+      border: 1px solid var(--border);
+      text-align: center;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+    .agent-icon { font-size: 24px; margin-bottom: 6px; }
+    .agent-name { font-size: 11px; font-weight: 700; color: var(--text); }
+    .agent-status { font-size: 11px; color: var(--green); font-weight: 600; margin-top: 3px; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 12px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">🦷</div>
+    <div>
+      <h1>Smile Dublin — Retention AI</h1>
+      <p>Weekly Intelligence Dashboard · Week of 24 March 2026</p>
+    </div>
+  </div>
+  <div class="badge"><span class="live-dot"></span> All agents running</div>
+</header>
+
+<div class="container">
+
+  <!-- Insight Banner -->
+  <div class="insight-banner">
+    <span>💡</span>
+    <span><strong>Key Insight:</strong> 33.3% of all negative feedback relates to <strong>Appointment Access</strong>. This is the root cause of patient churn and the #1 priority to fix this week.</span>
+  </div>
+
+  <!-- Agent Status -->
+  <p class="section-title">Agent Status</p>
+  <div class="agent-grid">
+    <div class="agent-badge"><div class="agent-icon">🔍</div><div class="agent-name">Feedback</div><div class="agent-status">✓ Complete</div></div>
+    <div class="agent-badge"><div class="agent-icon">📅</div><div class="agent-name">Access</div><div class="agent-status">✓ Complete</div></div>
+    <div class="agent-badge"><div class="agent-icon">💬</div><div class="agent-name">Communication</div><div class="agent-status">✓ Complete</div></div>
+    <div class="agent-badge"><div class="agent-icon">🔄</div><div class="agent-name">Reactivation</div><div class="agent-status">✓ Complete</div></div>
+    <div class="agent-badge"><div class="agent-icon">🌐</div><div class="agent-name">Digital</div><div class="agent-status">✓ Complete</div></div>
+    <div class="agent-badge"><div class="agent-icon">⭐</div><div class="agent-name">Reputation</div><div class="agent-status">✓ Complete</div></div>
+    <div class="agent-badge"><div class="agent-icon">🧠</div><div class="agent-name">Coordinator</div><div class="agent-status">✓ Running</div></div>
+  </div>
+
+  <!-- KPIs -->
+  <p class="section-title">Key Metrics</p>
+  <div class="kpi-grid">
+    <div class="kpi-card red">
+      <div class="kpi-label">Google Rating</div>
+      <div class="kpi-value">3.1</div>
+      <div class="kpi-target">Target: 4.6 / 5.0</div>
+      <span class="status-pill pill-red">Needs Work</span>
+      <div class="kpi-trend down">↘ 58 five-star reviews needed</div>
+    </div>
+    <div class="kpi-card amber">
+      <div class="kpi-label">Slot Utilisation</div>
+      <div class="kpi-value">44%</div>
+      <div class="kpi-target">Target: 85%</div>
+      <span class="status-pill pill-amber">Low</span>
+      <div class="kpi-trend neutral">13 open slots this week</div>
+    </div>
+    <div class="kpi-card red">
+      <div class="kpi-label">Inactive Patients</div>
+      <div class="kpi-value">11</div>
+      <div class="kpi-target">Target: 0</div>
+      <span class="status-pill pill-red">Action Needed</span>
+      <div class="kpi-trend up">↗ 1–2 recoverable this week</div>
+    </div>
+    <div class="kpi-card green">
+      <div class="kpi-label">Messages Queued</div>
+      <div class="kpi-value">15</div>
+      <div class="kpi-target">Target: 10+</div>
+      <span class="status-pill pill-green">Ready</span>
+      <div class="kpi-trend up">↗ 15 recall reminders</div>
+    </div>
+    <div class="kpi-card red">
+      <div class="kpi-label">Unresponded Reviews</div>
+      <div class="kpi-value">10</div>
+      <div class="kpi-target">Target: 0</div>
+      <span class="status-pill pill-red">Urgent</span>
+      <div class="kpi-trend down">↘ Drafts ready to send</div>
+    </div>
+    <div class="kpi-card amber">
+      <div class="kpi-label">SEO Issues</div>
+      <div class="kpi-value">3</div>
+      <div class="kpi-target">High priority</div>
+      <span class="status-pill pill-amber">Fix This Week</span>
+      <div class="kpi-trend neutral">5 total identified</div>
+    </div>
+  </div>
+
+  <!-- Charts Row -->
+  <p class="section-title">Analysis</p>
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>📊 Feedback Themes</h3>
+      <div class="chart-wrap">
+        <canvas id="themeChart"></canvas>
+      </div>
+    </div>
+    <div class="chart-card">
+      <h3>⭐ Sentiment Breakdown</h3>
+      <div class="chart-wrap">
+        <canvas id="sentimentChart"></canvas>
+      </div>
+    </div>
+    <div class="chart-card">
+      <h3>📅 Appointment Status</h3>
+      <div class="chart-wrap">
+        <canvas id="apptChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Causal Chain -->
+  <p class="section-title">Root Cause Analysis</p>
+  <div class="chain-card">
+    <h3>🔗 Why Patients Are Leaving — Causal Chain</h3>
+    <div class="chain-steps">
+      <div class="chain-step"><strong>Root Cause</strong>Low appointment availability</div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-step"><strong>Effect</strong>33% negative feedback on access</div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-step"><strong>Effect</strong>Patients switch to Bright Dental</div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-step"><strong>Effect</strong>Google rating drops to 3.1</div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-step"><strong>Result</strong>11 inactive patients + revenue loss</div>
+    </div>
+  </div>
+
+  <!-- Priority Actions + Waitlist -->
+  <div class="two-col">
+    <div>
+      <p class="section-title">Priority Actions This Week</p>
+      <div class="actions-card">
+        <div class="action-item">
+          <div class="action-rank">1</div>
+          <div class="action-content">
+            <h4>Add same-day appointment slots</h4>
+            <p>Contact 5 waitlisted patients immediately for open slots</p>
+            <div class="action-meta">
+              <span class="tag tag-impact">High Impact</span>
+              <span class="tag tag-agent">AccessAgent</span>
+              <span class="tag tag-time">This Week</span>
+            </div>
+          </div>
+        </div>
+        <div class="action-item">
+          <div class="action-rank">2</div>
+          <div class="action-content">
+            <h4>Launch reactivation SMS campaign</h4>
+            <p>Target 11 inactive patients — est. 1–2 recovered</p>
+            <div class="action-meta">
+              <span class="tag tag-impact">High Impact</span>
+              <span class="tag tag-agent">ReactivationAgent</span>
+              <span class="tag tag-time">Tuesday</span>
+            </div>
+          </div>
+        </div>
+        <div class="action-item">
+          <div class="action-rank">3</div>
+          <div class="action-content">
+            <h4>Respond to 10 unresponded reviews</h4>
+            <p>Draft responses ready. Need 58 more 5-star reviews for target.</p>
+            <div class="action-meta">
+              <span class="tag tag-impact">High Impact</span>
+              <span class="tag tag-agent">ReputationAgent</span>
+              <span class="tag tag-time">Today</span>
+            </div>
+          </div>
+        </div>
+        <div class="action-item">
+          <div class="action-rank">4</div>
+          <div class="action-content">
+            <h4>Fix website booking & mobile experience</h4>
+            <p>Add Calendly widget. Fix 3 high-priority SEO issues.</p>
+            <div class="action-meta">
+              <span class="tag tag-impact">High Impact</span>
+              <span class="tag tag-agent">DigitalAgent</span>
+              <span class="tag tag-time">This Week</span>
+            </div>
+          </div>
+        </div>
+        <div class="action-item">
+          <div class="action-rank">5</div>
+          <div class="action-content">
+            <h4>Send 15 recall reminders via SMS</h4>
+            <p>Patients overdue for check-up. Schedule for Monday 9am.</p>
+            <div class="action-meta">
+              <span class="tag tag-impact">Medium Impact</span>
+              <span class="tag tag-agent">CommAgent</span>
+              <span class="tag tag-time">Monday</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="section-title">Smart Waitlist — Inactive Patients</p>
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Patient</th>
+              <th>Last Visit</th>
+              <th>NPS</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="patient-name">Liam Walsh</div><div class="patient-status">Orthodontics</div></td>
+              <td>Nov 2023</td>
+              <td><span class="status-pill pill-red">3</span></td>
+              <td><span class="status-pill pill-red">12m+</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Cian Farrell</div><div class="patient-status">Consultation</div></td>
+              <td>Mar 2024</td>
+              <td><span class="status-pill pill-red">2</span></td>
+              <td><span class="status-pill pill-red">12m+</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Sean Gallagher</div><div class="patient-status">Crowns</div></td>
+              <td>Aug 2023</td>
+              <td><span class="status-pill pill-red">3</span></td>
+              <td><span class="status-pill pill-red">12m+</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Patrick Dolan</div><div class="patient-status">Root Canal</div></td>
+              <td>Jan 2024</td>
+              <td><span class="status-pill pill-amber">4</span></td>
+              <td><span class="status-pill pill-red">12m+</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Brian Sheridan</div><div class="patient-status">Bridges</div></td>
+              <td>May 2023</td>
+              <td><span class="status-pill pill-red">2</span></td>
+              <td><span class="status-pill pill-red">12m+</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Conor Kelly</div><div class="patient-status">Emergency</div></td>
+              <td>Jun 2024</td>
+              <td><span class="status-pill pill-amber">4</span></td>
+              <td><span class="status-pill pill-amber">9m</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Sarah O'Brien</div><div class="patient-status">Whitening</div></td>
+              <td>Sep 2024</td>
+              <td><span class="status-pill pill-amber">5</span></td>
+              <td><span class="status-pill pill-amber">6m</span></td>
+            </tr>
+            <tr>
+              <td><div class="patient-name">Roisin McCarthy</div><div class="patient-status">Cleaning</div></td>
+              <td>Dec 2024</td>
+              <td><span class="status-pill pill-amber">6</span></td>
+              <td><span class="status-pill pill-teal">3m</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Impact forecast -->
+  <p class="section-title">Expected Impact Forecast</p>
+  <div class="charts-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+    <div class="chart-card" style="border-top: 3px solid #028090;">
+      <h3>📅 Weeks 1–2</h3>
+      <p style="font-size:13px; margin-bottom:10px; color:var(--muted);">Immediate actions taken</p>
+      <ul style="font-size:13px; padding-left:16px; line-height:1.8;">
+        <li>+8–12% booking rate</li>
+        <li>10–15% reactivation response</li>
+        <li>Google rating +0.2</li>
+        <li>10 review responses published</li>
+      </ul>
+    </div>
+    <div class="chart-card" style="border-top: 3px solid #00A896;">
+      <h3>📅 Weeks 3–4</h3>
+      <p style="font-size:13px; margin-bottom:10px; color:var(--muted);">Systems coming online</p>
+      <ul style="font-size:13px; padding-left:16px; line-height:1.8;">
+        <li>Online booking live (Calendly)</li>
+        <li>+5% new patient enquiries</li>
+        <li>SEO improvements indexed</li>
+        <li>Blog post driving traffic</li>
+      </ul>
+    </div>
+    <div class="chart-card" style="border-top: 3px solid #02C39A;">
+      <h3>📅 Month 2</h3>
+      <p style="font-size:13px; margin-bottom:10px; color:var(--muted);">Full system running</p>
+      <ul style="font-size:13px; padding-left:16px; line-height:1.8;">
+        <li>10–20% inactive patients back</li>
+        <li>Google rating → 4.5+</li>
+        <li>Competing with Bright Dental</li>
+        <li>A/B test winner identified</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Smile Dublin Patient Retention AI · Generated 24 March 2026 · Powered by 7 AI Agents
+</footer>
+
+<script>
+  // Feedback themes chart
+  new Chart(document.getElementById('themeChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Appointment Access', 'Outdated Digital', 'Slow Response', 'Pricing', 'Positive'],
+      datasets: [{
+        data: [33, 23, 20, 10, 14],
+        backgroundColor: ['#ef4444', '#f59e0b', '#8b5cf6', '#06b6d4', '#10b981'],
+        borderWidth: 2, borderColor: '#fff',
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { position: 'bottom', labels: { font: { size: 11 }, padding: 10 } }
+      }
+    }
+  });
+
+  // Sentiment chart
+  new Chart(document.getElementById('sentimentChart'), {
+    type: 'bar',
+    data: {
+      labels: ['Negative', 'Neutral', 'Positive'],
+      datasets: [{
+        data: [58, 17, 25],
+        backgroundColor: ['#ef4444', '#f59e0b', '#10b981'],
+        borderRadius: 6,
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: {
+          beginAtZero: true,
+          grid: { color: '#e2e8f0' },
+          ticks: { font: { size: 11 } }
+        },
+        x: { grid: { display: false }, ticks: { font: { size: 11 } } }
+      }
+    }
+  });
+
+  // Appointment status chart
+  new Chart(document.getElementById('apptChart'), {
+    type: 'bar',
+    data: {
+      labels: ['Confirmed', 'Available', 'Cancelled'],
+      datasets: [{
+        data: [11, 13, 1],
+        backgroundColor: ['#028090', '#02C39A', '#ef4444'],
+        borderRadius: 6,
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: {
+          beginAtZero: true,
+          grid: { color: '#e2e8f0' },
+          ticks: { font: { size: 11 } }
+        },
+        x: { grid: { display: false }, ticks: { font: { size: 11 } } }
+      }
+    }
+  });
+</script>
+</body>
+</html>

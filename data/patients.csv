@@ -1,0 +1,21 @@
+patient_id,name,email,phone,last_visit,total_visits,treatment_type,status,nps_score,notes
+P001,John Murphy,john.murphy@gmail.com,+353871234567,2025-07-15,8,General Checkup,active,8,Regular patient
+P002,Sarah O'Brien,sarah.obrien@gmail.com,+353872345678,2024-09-03,3,Whitening,inactive_6m,5,Complained about wait times
+P003,Liam Walsh,liam.walsh@gmail.com,+353873456789,2023-11-20,12,Orthodontics,inactive_12m,3,Left for Bright Dental
+P004,Emma Byrne,emma.byrne@gmail.com,+353874567890,2025-10-01,5,General Checkup,active,9,Happy with service
+P005,Conor Kelly,conor.kelly@gmail.com,+353875678901,2024-06-15,2,Emergency,inactive_9m,4,Hard to get appointment
+P006,Aoife Doyle,aoife.doyle@gmail.com,+353876789012,2025-11-20,6,Cleaning,active,7,Occasional delays
+P007,Cian Farrell,cian.farrell@gmail.com,+353877890123,2024-03-10,1,Consultation,inactive_12m,2,Never returned after first visit
+P008,Niamh Hennessy,niamh.hennessy@gmail.com,+353878901234,2025-08-22,9,Fillings,active,8,Long-term patient
+P009,Roisin McCarthy,roisin.mccarthy@gmail.com,+353879012345,2024-12-05,4,Cleaning,inactive_3m,6,Moved area temporarily
+P010,Sean Gallagher,sean.gallagher@gmail.com,+353870123456,2023-08-30,7,Crowns,inactive_12m,3,Went to competitor
+P011,Fiona Burke,fiona.burke@gmail.com,+353871111111,2025-09-14,11,Orthodontics,active,9,Very satisfied
+P012,Declan Ryan,declan.ryan@gmail.com,+353872222222,2024-07-19,2,Whitening,inactive_9m,5,Booking system frustration
+P013,Orla Quinn,orla.quinn@gmail.com,+353873333333,2025-12-01,3,General Checkup,active,7,New patient referral
+P014,Patrick Dolan,patrick.dolan@gmail.com,+353874444444,2024-01-25,5,Root Canal,inactive_12m,4,Price concerns
+P015,Ciara Lynch,ciara.lynch@gmail.com,+353875555555,2025-10-30,7,Cleaning,active,8,Regular
+P016,Michael O'Connor,michael.oconnor@gmail.com,+353876666666,2024-08-08,3,General Checkup,inactive_6m,5,Tried to book, no slots
+P017,Aisling Fitzgerald,aisling.fitzgerald@gmail.com,+353877777777,2025-07-07,4,Fillings,active,6,Website hard to use
+P018,Brian Sheridan,brian.sheridan@gmail.com,+353878888888,2023-05-12,8,Bridges,inactive_12m,2,Bad experience, left review
+P019,Maeve Connolly,maeve.connolly@gmail.com,+353879999999,2024-11-11,6,Cleaning,inactive_3m,7,Due for recall
+P020,Tadhg Brennan,tadhg.brennan@gmail.com,+353870000001,2025-11-05,2,Emergency,active,8,Recent patient

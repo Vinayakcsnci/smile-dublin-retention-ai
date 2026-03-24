@@ -1,0 +1,16 @@
+review_id,patient_id,platform,rating,date,text,responded,sentiment
+R001,P003,Google,2,2023-12-01,"Waited 3 weeks for an appointment. Eventually gave up and went to Bright Dental down the road. Much easier to book there.",false,negative
+R002,P004,Google,5,2025-10-05,"Brilliant service as always. Dr. Smile Dublin team are so professional and friendly. Highly recommend!",true,positive
+R003,P007,Google,1,2024-04-01,"Tried to book online, website is completely outdated. Couldn't find the booking page. Called 4 times before someone answered. Won't be back.",false,negative
+R004,P018,Google,2,2023-06-01,"Had a filling done and the experience was just awful. No follow-up, no check-in message. Feels like they don't care once they have your money.",false,negative
+R005,P011,Google,5,2025-09-20,"Such a professional team! My braces journey has been fantastic. Regular updates and reminders, always on time. 10/10",true,positive
+R006,P005,Google,3,2024-07-01,"Decent dentist but really hard to get an appointment. I had to wait 4 weeks for a simple cleaning. They need more slots.",false,neutral
+R007,P002,Google,2,2024-09-10,"Slow response to emails. Asked about a quote for whitening 3 times before getting an answer. The work itself was fine but communication is poor.",false,negative
+R008,P014,Google,3,2023-02-10,"Good dentist but prices feel high and the website doesn't show a price list. Booking is a pain, no online option.",false,neutral
+R009,P008,Google,5,2025-08-30,"Love this place. Been coming for years. Always feel well looked after. Dr. Murphy is brilliant.",true,positive
+R010,P016,Google,2,2024-08-15,"Called to book and was told there was a 3 week wait. For a checkup! Ridiculous. Went to Bright Dental instead, got seen next day.",false,negative
+R011,P012,Google,3,2024-07-25,"The work is fine but the whole booking experience is frustrating. Website doesn't work properly and phone lines are busy all morning.",false,neutral
+R012,P001,Google,4,2025-07-20,"Good practice overall. Would give 5 stars if the booking system was better. Hard to find available slots.",true,positive
+R013,P006,Google,4,2025-11-25,"Nice dentist, good team. Sometimes a bit slow to reply to messages but overall happy.",true,positive
+R014,P019,Google,4,2024-11-15,"Good experience for cleaning. Recall reminder was helpful. Waiting area could be modernised.",false,positive
+R015,P010,Google,1,2023-09-05,"Completely lost me as a patient. Couldn't get an appointment for 5 weeks, no online booking, website looks like it's from 2010. Bright Dental is streets ahead.",false,negative

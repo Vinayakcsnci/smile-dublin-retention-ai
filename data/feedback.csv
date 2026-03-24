@@ -1,0 +1,16 @@
+feedback_id,patient_id,date,channel,message,theme,sentiment,staff_note
+F001,P002,2024-09-05,SMS Reply,"I replied to confirm my appointment but nobody got back to me for 2 days",slow_response,negative,Patient frustrated with lag
+F002,P005,2024-06-20,Phone Call,"Called to get an appointment and was told next available is 3 weeks away",appointment_access,negative,Peak period - fully booked
+F003,P007,2024-04-05,Email,"The website link for booking doesn't work, I tried 3 times",outdated_digital,negative,Website booking form broken
+F004,P016,2024-08-20,Phone Call,"I just wanted a quick checkup but couldn't get anything for weeks",appointment_access,negative,No flexibility in schedule
+F005,P012,2024-07-22,SMS Reply,"Hard to know what's available, can't book online",outdated_digital,negative,No online booking system
+F006,P009,2024-12-10,Email,"Moving back to Dublin, want to rebook - how do I do this?",other,neutral,Reactivation opportunity
+F007,P014,2023-02-12,Phone Call,"The price for root canal wasn't on the website, I had to call twice",outdated_digital,negative,Price transparency issue
+F008,P019,2024-11-16,SMS Reply,"Got the reminder thanks - will call to rebook",appointment_access,positive,Follow-up booking needed
+F009,P006,2025-11-28,Email,"Sometimes slow to reply to WhatsApp messages",slow_response,neutral,Staff need to monitor messages
+F010,P001,2025-07-22,SMS Reply,"Appointment reminder was helpful, thanks",communication,positive,Patient appreciates reminders
+F011,P017,2025-07-10,Email,"I tried to navigate the website on my phone and it was hard to find the contact info",outdated_digital,negative,Mobile website poor
+F012,P018,2023-06-03,Email,"No follow-up after my treatment. A simple message would have been nice.",slow_response,negative,No post-visit follow-up protocol
+F013,P010,2023-09-08,Phone Call,"Waited 5 weeks for appointment, I've moved to another dentist now",appointment_access,negative,Lost patient
+F014,P003,2023-12-05,Phone Call,"Your competitor does same-day bookings, why can't you?",appointment_access,negative,Competitor comparison
+F015,P008,2025-08-25,SMS Reply,"Great visit as always, see you next time",other,positive,Happy long-term patient

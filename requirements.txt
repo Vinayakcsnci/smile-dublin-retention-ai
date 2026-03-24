@@ -1,0 +1,29 @@
+# Smile Dublin Patient Retention AI — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core (standard library only for basic usage — no install needed)
+# csv, json, datetime, collections, pathlib are all built-in
+
+# Optional: Enhanced LLM analysis
+openai>=1.0.0           # OpenAI-compatible API client
+anthropic>=0.25.0       # Claude API (alternative LLM)
+
+# Optional: SMS & Email automation
+twilio>=8.0.0           # SMS via Twilio
+sendgrid>=6.0.0         # Email via SendGrid
+
+# Optional: Scheduling
+schedule>=1.2.0         # Simple Python task scheduler
+APScheduler>=3.10.0     # Advanced scheduler
+
+# Optional: Data analysis & reporting
+pandas>=2.0.0           # Data manipulation
+matplotlib>=3.7.0       # Charts
+jinja2>=3.1.0           # HTML report templates
+
+# Optional: Web scraping (for review monitoring)
+requests>=2.31.0        # HTTP requests
+beautifulsoup4>=4.12.0  # HTML parsing
+
+# Development
+python-dotenv>=1.0.0    # Load .env config files
